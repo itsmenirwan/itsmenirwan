@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Nirwan</h1>
 <h3 align="center">A Tiny Ball of Curiosity!</h3>
 
+[![@itsmenirwan's contributions as Christmas lights](https://commitlights.e5d.workers.dev/api/lights/itsmenirwan.svg)](https://commitlights.e5d.workers.dev/?u=itsmenirwan&utm_source=readme&utm_medium=embed&utm_campaign=s1)
+
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=itsmenirwan" alt="itsmenirwan" /></a> </p>
 
 <p align="left"> <a href="https://twitter.com/itsmenirwan" target="blank"><img src="https://img.shields.io/twitter/follow/itsmenirwan?logo=twitter&style=for-the-badge" alt="itsmenirwan" /></a> </p>
